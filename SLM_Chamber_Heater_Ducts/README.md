@@ -14,6 +14,7 @@ Monolith receives 5% of all sales of these parts from the vendors below, helping
 
 - DK Supply: [100W ducts](https://diodekingsupply.com/products/100w-slm-chamber-heater-ducts-for-pfa) · [500W ducts and mounting-plate options](https://diodekingsupply.com/products/slm-chamber-heater-ducts-and-plate)
 - 3DKATTEN: [100W and 500W ducts and mounting plates](https://3dkatten.se/products/slm-chamber-heater-ducts)
+- Pjotr3DShop: [100W and 500W ducts and mounting-plate options](https://pjotr3dshop.com/products/slm-chamber-heater-ducts-aluminium)
 
 ![1](Images/Chamber_heaters.png)
 
