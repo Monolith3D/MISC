@@ -10,11 +10,9 @@ Simple SLM ducts with mounting solutions for the common 500W and 100W PTC heater
 
 ## Trusted Vendors
 
-Monolith receives 5% of all sales of these parts from the vendors below, helping fund continued development.
+### [Where to buy →](https://monolith3d.xyz/#heater-ducts)
 
-- DK Supply: [100W ducts](https://diodekingsupply.com/products/100w-slm-chamber-heater-ducts-for-pfa) · [500W ducts and mounting-plate options](https://diodekingsupply.com/products/slm-chamber-heater-ducts-and-plate)
-- 3DKATTEN: [100W and 500W ducts and mounting plates](https://3dkatten.se/products/slm-chamber-heater-ducts)
-- Pjotr3DShop: [100W and 500W ducts and mounting-plate options](https://pjotr3dshop.com/products/slm-chamber-heater-ducts-aluminium)
+Monolith receives 5% of all sales of these parts from the listed vendors, helping fund continued development.
 
 ![1](Images/Chamber_heaters.png)
 
